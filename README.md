@@ -315,45 +315,7 @@ http://localhost:8080
 
 ---
 
-# ⚙️ Environment Variables
 
-## Backend
-
-Configure the following variables:
-
-```properties
-DATABASE_URL=
-
-DB_USERNAME=
-
-DB_PASSWORD=
-
-JWT_SECRET=
-
-CLOUDINARY_CLOUD_NAME=
-
-CLOUDINARY_API_KEY=
-
-CLOUDINARY_API_SECRET=
-
-FIREBASE_SERVICE_ACCOUNT=
-```
-
----
-
-## Frontend
-
-```env
-VITE_API_BASE_URL=
-VITE_FIREBASE_API_KEY=
-VITE_FIREBASE_AUTH_DOMAIN=
-VITE_FIREBASE_PROJECT_ID=
-VITE_FIREBASE_STORAGE_BUCKET=
-VITE_FIREBASE_MESSAGING_SENDER_ID=
-VITE_FIREBASE_APP_ID=
-```
-
----
 
 # 🌍 Deployment
 
